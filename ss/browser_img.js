@@ -28,6 +28,6 @@ window.ssImg = async function (job, KEY) {
     meta.images.push(c);
   }
   dl(new Blob([JSON.stringify(meta, null, 1)], { type: 'application/json' }), `${job.id}_meta.json`);
-  return 'DONE ' + used_model + ' ' + errs.join(',') + ' | ' + meta.images.map((c, i) => i + ':' + (c ? c.title + ' [' + c.lic + ']' : 'NONE')).join(' ; ');
+  return 'DONE ' + used_model + ' ' | ' + meta.images.map((c, i) => i + ':' + (c ? c.title + ' [' + c.lic + ']' : 'NONE')).join(' ; ');
 };
 'ssGen2 ready';
