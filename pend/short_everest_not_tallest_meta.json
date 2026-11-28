@@ -1,0 +1,48 @@
+{
+ "id": "short_everest_not_tallest",
+ "tts_model": "ui",
+ "images": [
+  {
+   "title": "File:Everest, Himalayas.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Everest%2C_Himalayas.jpg/1920px-Everest%2C_Himalayas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lic": "CC BY 4.0",
+   "artist": "Vyacheslav Argenberg"
+  },
+  {
+   "title": "File:Everest North Face toward Base Camp Tibet Luca Galuzzi 2006.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Everest_North_Face_toward_Base_Camp_Tibet_Luca_Galuzzi_2006.jpg/1920px-Everest_North_Face_toward_Base_Camp_Tibet_Luca_Galuzzi_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lic": "CC BY-SA 2.5",
+   "artist": "Luca Galuzzi (Lucag)"
+  },
+  {
+   "title": "File:Mauna Kea Eastern Telescopes.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Mauna_Kea_Eastern_Telescopes.jpg/1920px-Mauna_Kea_Eastern_Telescopes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lic": "CC BY 4.0",
+   "artist": "Generic1139"
+  },
+  {
+   "title": "File:The Earth seen from Apollo 17.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/1920px-The_Earth_seen_from_Apollo_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lic": "Public domain",
+   "artist": "NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans"
+  },
+  {
+   "title": "File:Vicuña - Chimborazo, Ecuador.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Vicu%C3%B1a_-_Chimborazo%2C_Ecuador.jpg/1920px-Vicu%C3%B1a_-_Chimborazo%2C_Ecuador.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lic": "CC BY-SA 3.0",
+   "artist": "Dabit100 /  David Torres Costales  Riobamba"
+  },
+  {
+   "title": "File:Chimborazo 2022-12-05.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Chimborazo_2022-12-05.jpg/1920px-Chimborazo_2022-12-05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lic": "CC BY-SA 4.0",
+   "artist": "Morgen Mills"
+  },
+  {
+   "title": "File:Himalayas.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Himalayas.jpg/1920px-Himalayas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "lic": "Public domain",
+   "artist": "NASA"
+  }
+ ]
+}
