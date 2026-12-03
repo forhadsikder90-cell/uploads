@@ -1,0 +1,15 @@
+The attached audio is a Bangla narration that reads the following 7 numbered paragraphs in order. For each paragraph, give the time in seconds (with one decimal) at which its first word starts being spoken in the audio. Reply ONLY with a JSON array of 7 numbers, nothing else.
+
+1. হ্যালো সোনামণিরা! আমি টুনটুনি। আকাশ কেন নীল, জানো? চলো জেনে নিই!
+
+2. সূর্যের সাদা আলোর ভেতরে লুকিয়ে আছে অনেক রং, ঠিক রংধনুর মতো!
+
+3. আলো যখন বাতাসের ভেতর দিয়ে আসে, বাতাস নীল আলোকে সবচেয়ে বেশি ছড়িয়ে দেয়।
+
+4. তাই যেদিকেই তাকাই, নীল আলো চোখে আসে, আকাশ দেখায় নীল!
+
+5. আর সন্ধ্যায় আলো অনেক বেশি বাতাস পেরিয়ে আসে, তাই আকাশ হয় কমলা-লাল!
+
+6. বলো তো, দিনের বেলা আকাশ কোন রঙের দেখায়?
+
+7. নীল! শাবাশ! আব্বু-আম্মুকে বলো টুনটুনির খেলাঘর সাবস্ক্রাইব করে দিতে। টাটা!
