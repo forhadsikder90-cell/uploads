@@ -1,8 +1,0 @@
-The attached audio is a Bangla narration of the following 6 numbered paragraphs, read in order. For each paragraph, give the time in seconds (decimal, from the start of the audio) when the narrator starts speaking its first word. Reply ONLY with a JSON array of 6 numbers, nothing else.
-
-1. হ্যালো সোনামণিরা! আমি টুনটুনি। আজ শিখব ইংরেজি বর্ণ ভি, ডাবলিউ আর এক্স!
-2. এটা হলো ভি। ভি ফর ভায়োলিন! ভায়োলিন মানে বেহালা, বাজে মিষ্টি সুরে!
-3. এটা হলো ডাবলিউ। ডাবলিউ ফর ওয়াটারমেলন! ওয়াটারমেলন মানে তরমুজ, ভেতরটা লাল!
-4. এটা হলো এক্স। এক্স থাকে শব্দের শেষে, যেমন ফক্স, মানে শিয়াল। আর বক্স, মানে বাক্স!
-5. এবার আমার সঙ্গে জোরে জোরে বলো তো! ভি, ডাবলিউ, এক্স!
-6. শাবাশ সোনামণি! পরের বার শিখব ত, থ আর দ। আব্বু-আম্মুকে বলো টুনটুনির খেলাঘর সাবস্ক্রাইব করে দিতে। টাটা!

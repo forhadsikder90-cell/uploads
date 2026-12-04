@@ -1,8 +1,0 @@
-The attached audio is a Bangla narration of the following 6 numbered paragraphs, read in order. For each paragraph, give the time in seconds (decimal, from the start of the audio) when the narrator starts speaking its first word. Reply ONLY with a JSON array of 6 numbers, nothing else.
-
-1. হ্যালো সোনামণিরা! আমি টুনটুনি। আজ খেলব বেশি-কম খেলা! গুনে বলো, কোথায় বেশি!
-2. ওপরে আছে তিনটা আপেল। নিচে আছে পাঁচটা আপেল। কোথায় বেশি? নিচে! পাঁচ তো তিনের চেয়ে বেশি।
-3. এবার দেখো, ওপরে চারটা মাছ, নিচে দুটো মাছ। কোথায় কম? নিচে! দুই তো চারের চেয়ে কম।
-4. এবার তুমি বলো! ওপরে দুটো বেলুন, নিচেও দুটো বেলুন। কোথায় বেশি?
-5. কোথাও বেশি নয়! দুই আর দুই, সমান সমান!
-6. শাবাশ! আব্বু-আম্মুকে বলো টুনটুনির খেলাঘর সাবস্ক্রাইব করে দিতে। টাটা!
