@@ -1,0 +1,9 @@
+This audio is a Bangla narration of the following numbered paragraphs, read in order. For each paragraph, give the time in seconds (from the start of the audio, with decimals) when its first word starts being spoken. Reply ONLY with a JSON array of 7 numbers, nothing else.
+
+1. এটা কী? ডিম! কিন্তু ডিমের আকারের নাম জানো? চলো শিখি নতুন চারটা আকার!
+2. ডিম দেখতে লম্বাটে গোল। এই আকারের নাম ডিম্বাকার!
+3. দরজা দেখো! দুই পাশ লম্বা, দুই পাশ ছোট। এর নাম আয়তক্ষেত্র!
+4. এটা হার্ট, ভালোবাসার আকার! দুই হাতে একটা হার্ট বানাও তো!
+5. আকাশে বাঁকা চাঁদ! এই আকার অর্ধচন্দ্র। কলাও দেখতে বাঁকা চাঁদের মতো!
+6. বলো তো, দরজা কোন আকারের?
+7. আয়তক্ষেত্র! শাবাশ! আব্বু-আম্মুকে বলো টুনটুনির খেলাঘর সাবস্ক্রাইব করে দিতে। টাটা!

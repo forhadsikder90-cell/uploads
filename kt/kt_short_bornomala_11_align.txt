@@ -1,0 +1,9 @@
+This audio is a Bangla narration of the following numbered paragraphs, read in order. For each paragraph, give the time in seconds (from the start of the audio, with decimals) when its first word starts being spoken. Reply ONLY with a JSON array of 7 numbers, nothing else.
+
+1. ছলাৎ ছলাৎ! নদীতে কী আসছে? একটা নৌকা! চলো, নৌকায় চড়ে শিখি ধ, ন আর প!
+2. এটা হলো ধ। ধ-তে ধান! সোনালি ধান থেকেই তো হয় ভাত।
+3. এটা হলো ন। ন-তে নৌকা! নৌকা চলে নদীর পানিতে, দুলে দুলে।
+4. এটা হলো প। প-তে প্রজাপতি! রঙিন ডানা মেলে ফুলে ফুলে ওড়ে।
+5. বলো তো, নৌকা কোন বর্ণ দিয়ে শুরু?
+6. ন! শাবাশ! এবার জোরে জোরে বলো, ধ, ন, প!
+7. পরের বার শিখব ফ, ব আর ভ। আব্বু-আম্মুকে বলো টুনটুনির খেলাঘর সাবস্ক্রাইব করে দিতে। টাটা!
