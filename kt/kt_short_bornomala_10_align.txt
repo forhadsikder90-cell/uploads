@@ -1,0 +1,13 @@
+Below is the exact Bangla script read in the attached audio, split into numbered paragraphs. For each paragraph give the time (in seconds, decimals) where its narration STARTS in the audio. Reply ONLY with a JSON array of numbers, one per paragraph, in order.
+
+1. হ্যালো সোনামণিরা! আমি টুনটুনি। আজ শিখব আরও তিনটা ব্যঞ্জনবর্ণ, ত, থ আর দ!
+
+2. এটা হলো ত। ত-তে তারা! রাতের আকাশে তারা জ্বলে মিটমিট।
+
+3. এটা হলো থ। থ-তে থালা! থালায় করে আমরা ভাত খাই।
+
+4. এটা হলো দ। দ-তে দাঁত! দাঁত মেজে হাসি দাও ঝকঝকে!
+
+5. এবার আমার সঙ্গে জোরে জোরে বলো তো! ত, থ, দ!
+
+6. শাবাশ সোনামণি! পরের বার শিখব ধ, ন আর প। আব্বু-আম্মুকে বলো টুনটুনির খেলাঘর সাবস্ক্রাইব করে দিতে। টাটা!
