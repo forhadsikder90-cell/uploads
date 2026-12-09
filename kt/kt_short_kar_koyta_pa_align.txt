@@ -1,9 +1,0 @@
-Listen to this Bangla audio. It reads the following numbered paragraphs in order. For each paragraph give the time in seconds (with one decimal) when its first word starts. Reply ONLY with a JSON array of numbers, one per paragraph, nothing else.
-
-1. টুক টুক টুক! কে হাঁটছে? একটা মুরগি! বলো তো, মুরগির কয়টা পা?
-2. মুরগির পা দুটো! এক, দুই।
-3. বিড়ালের পা চারটা! এক, দুই, তিন, চার। মিয়াও!
-4. পিঁপড়ের পা ছয়টা! এত্তগুলো পা নিয়ে সে টুকটুক করে হাঁটে।
-5. আর অক্টোপাসের আছে আটটা লম্বা বাহু! আট!
-6. এবার বলো, একটা মুরগি আর একটা বিড়াল, দুজনের মিলে কয়টা পা?
-7. ছয়টা! দুই আর চার মিলে ছয়। শাবাশ! আব্বু-আম্মুকে বলো টুনটুনির খেলাঘর সাবস্ক্রাইব করে দিতে। টাটা!
