@@ -1,0 +1,9 @@
+Listen to this Bangla audio. It reads the following numbered paragraphs in order. For each paragraph give the time in seconds (with one decimal) when its first word starts. Reply ONLY with a JSON array of numbers, one per paragraph, nothing else.
+
+1. শোঁ-ও-ও! রকেট উড়ছে আকাশে! চলো, রকেটের সঙ্গে আজ শিখি ম, য আর র!
+2. এটা হলো ম। ম-তে মাছ! মাছ পানিতে সাঁতার কাটে, ছলাৎ ছলাৎ!
+3. এটা হলো য। য-তে যোগ! এক যোগ এক, সমান দুই!
+4. এটা হলো র। র-তে রকেট! রকেট উড়ে যায় অনেক উঁচুতে।
+5. এবার খেলা! কোনটা ম দিয়ে শুরু? মাছ, না রকেট?
+6. মাছ! শাবাশ! এবার জোরে বলো, ম, য, র!
+7. পরের বার শিখব ল, শ আর ষ। আব্বু-আম্মুকে বলো টুনটুনির খেলাঘর সাবস্ক্রাইব করে দিতে। টাটা!
