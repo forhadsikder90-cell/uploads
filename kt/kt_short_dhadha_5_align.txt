@@ -1,0 +1,9 @@
+This audio is a Bangla narration of the numbered paragraphs below, read in order. For each paragraph give the time in seconds (decimal) at which its FIRST word starts in the audio. Reply ONLY with a JSON array of 7 numbers, nothing else.
+
+1. ধাঁধা! আমার আছে অনেক পাতা, কিন্তু আমি গাছ নই। বলো তো আমি কী?
+2. বই! বইয়ের পাতা উল্টে উল্টে আমরা পড়ি। ঠিক বলেছ!
+3. সাদা সাদা, ঠান্ডা ঠান্ডা। রোদে রাখলে গলে গলে পানি হয়ে যায়। কী সেটা?
+4. বরফ! দারুণ!
+5. বাইরে সবুজ, ভেতরে লাল, মাঝে মাঝে কালো দানা। গরমে খেতে কী মজা! কী সেটা?
+6. তরমুজ! শাবাশ!
+7. তিনটাই পারলে? তুমি তো দারুণ বুদ্ধিমান! আব্বু-আম্মুকে বলো টুনটুনির খেলাঘর সাবস্ক্রাইব করে দিতে। টাটা!
