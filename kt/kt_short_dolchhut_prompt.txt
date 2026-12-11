@@ -1,0 +1,9 @@
+The attached audio is a Bangla narration of the following numbered paragraphs, read in order. For each paragraph give the time in seconds (with one decimal) at which it starts being spoken in the audio. Reply ONLY with a JSON array of 7 numbers, nothing else.
+
+1. তিনটা লাল, একটা নীল! কোনটা দলছুট? বলো তো!
+2. ব্লুবেরি! বাকি সবাই লাল, শুধু ব্লুবেরি নীল!
+3. এবার হলুদের পালা! কলা, সূর্যমুখী, ব্রকোলি আর তারা। কোনটা দলছুট?
+4. ব্রকোলি! ব্রকোলি সবুজ, বাকিরা হলুদ।
+5. এবার আকারের খেলা! চারটার মধ্যে তিনটা গোল। কোনটা গোল নয়?
+6. পিৎজার টুকরো! ওটা ত্রিভুজ, তিনটা কোণা। বাকি সবাই গোল!
+7. ঘরে খুঁজে দেখো তো, তিনটা গোল জিনিস! আব্বু-আম্মুকে বলো টুনটুনির খেলাঘর সাবস্ক্রাইব করে দিতে। টাটা!

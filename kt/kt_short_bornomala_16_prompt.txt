@@ -1,0 +1,9 @@
+The attached audio is a Bangla narration of the following numbered paragraphs, read in order. For each paragraph give the time in seconds (with one decimal) at which it starts being spoken in the audio. Reply ONLY with a JSON array of 7 numbers, nothing else.
+
+1. কড়াৎ! আকাশে কী চমকাল? বিদ্যুৎ! চলো, আজ শিখি ঢ়, য় আর ৎ!
+2. এটা হলো ঢ়। ঢ-এর নিচে ফোঁটা! আষাঢ় মাসে ঝমঝম বৃষ্টি। আ-ষা-ঢ়, শেষে ঢ়!
+3. এটা হলো য়। বলো তো, ময়ূর। ম-য়ূ-র, মাঝখানে য়!
+4. এটা হলো ৎ, খণ্ড ত। বিদ্যুৎ শব্দের শেষে আছে ৎ!
+5. এবার খেলা! কোনটার নামে য় আছে? ময়ূর, না বিড়াল?
+6. ময়ূর! দারুণ! এবার জোরে বলো, ঢ়, য়, ৎ!
+7. পরের বার শিখব অনুস্বার, বিসর্গ, চন্দ্রবিন্দু। আব্বু-আম্মুকে বলো টুনটুনির খেলাঘর সাবস্ক্রাইব করে দিতে। টাটা!
