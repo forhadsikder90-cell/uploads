@@ -1,0 +1,9 @@
+This audio is a Bangla narration of the following numbered paragraphs, read in order. For each paragraph, give the time in seconds (with one decimal) when its first word starts. Reply ONLY with a JSON array of 7 numbers, nothing else.
+
+1. হালুম! কে ডাকল? আরে, এ যে সিংহ! চলো, আজ শিখি স, হ আর ড়!
+2. এটা হলো স। স-তে সিংহ! সিংহের মাথায় ঝাঁকড়া কেশর।
+3. এটা হলো হ। হ-তে হাঁস! হাঁস পানিতে সাঁতার কাটে, প্যাঁক প্যাঁক!
+4. এটা হলো ড়। ড-এর নিচে একটা ফোঁটা! গাড়ি বলার সময় শোনো, গা-ড়ি, মাঝখানে আছে ড়!
+5. এবার খেলা! কোনটা হ দিয়ে শুরু? সিংহ, না হাঁস?
+6. হাঁস! দারুণ! এবার জোরে বলো, স, হ, ড়!
+7. পরের বার শিখব ঢ়, য় আর ৎ। আব্বু-আম্মুকে বলো টুনটুনির খেলাঘর সাবস্ক্রাইব করে দিতে। টাটা!
