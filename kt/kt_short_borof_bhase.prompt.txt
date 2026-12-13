@@ -1,0 +1,17 @@
+Listen to this Bangla narration audio. It reads the following numbered paragraphs in order:
+
+1. টুপ! বরফ পানিতে ফেললাম। ডুবল না কেন? ভাসছে!
+
+2. খুব ঠান্ডায় পানি জমে শক্ত হয়, সেটাই বরফ!
+
+3. পানি জমে বরফ হলে একটু ফুলে বড় হয়। তাই সমান মাপের পানির চেয়ে বরফ হালকা!
+
+4. হালকা জিনিস পানিতে ভাসে। তাই বরফও ভাসে!
+
+5. বলো তো, সাগরের বরফের পাহাড়ও কি ভাসে? হ্যাঁ, না না?
+
+6. হ্যাঁ, ভাসে! তবে তার বেশির ভাগটা থাকে পানির নিচে।
+
+7. গ্লাসে বরফ ফেলে দেখো! আব্বু-আম্মুকে বলো টুনটুনির খেলাঘর সাবস্ক্রাইব করে দিতে। টাটা!
+
+For each paragraph, give the time in seconds (decimals) at which its FIRST word starts in the audio. Reply ONLY with a JSON array of 7 numbers, nothing else.
