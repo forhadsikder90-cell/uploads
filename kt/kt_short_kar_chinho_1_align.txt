@@ -1,0 +1,15 @@
+The attached audio is a Bangla narration of the text below, which is split into 7 numbered paragraphs. For each paragraph, give the time in seconds (with one decimal) at which that paragraph starts being spoken in the audio. Reply ONLY with a JSON array of 7 numbers, nothing else.
+
+1. টুক! ব-এর পাশে একটা লাঠি বসালাম। এখন কী হলো? বা!
+
+2. এই লাঠির নাম আ-কার। আ-কার বসলে ব হয়ে যায় বা। বা দিয়ে বাঘ!
+
+3. এবার ই-কার। মজার ব্যাপার, ই-কার বসে বর্ণের আগে, বাঁ দিকে! ট আর ই-কার মিলে টি। টিয়া পাখি!
+
+4. বলো তো, ম আর আ-কার মিলে কী হয়?
+
+5. মা! আমাদের সবচেয়ে প্রিয় শব্দ, মা!
+
+6. আরেকটা! ম আর ই-কার মিলে? মি! বিড়াল ডাকে মিউ মিউ!
+
+7. কাল শিখব আরও কার চিহ্ন! আব্বু-আম্মুকে বলো টুনটুনির খেলাঘর সাবস্ক্রাইব করে দিতে। টাটা!

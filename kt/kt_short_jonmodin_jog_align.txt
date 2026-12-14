@@ -1,0 +1,17 @@
+The attached audio is a Bangla narration of the text below, which is split into 8 numbered paragraphs. For each paragraph, give the time in seconds (with one decimal) at which that paragraph starts being spoken in the audio. Reply ONLY with a JSON array of 8 numbers, nothing else.
+
+1. ফুঁ! আজ টুনটুনির জন্মদিন! পার্টিতে কী কী আছে? চলো, গুনে গুনে যোগ করি!
+
+2. এই দিকে দুইটা মোমবাতি, আর ওই দিকে তিনটা। দুই আর তিন মিলে কত?
+
+3. পাঁচ! এক, দুই, তিন, চার, পাঁচ! এবার জোরে ফুঁ দাও!
+
+4. এবার কাপকেক! তিনটা কাপকেক, আরও একটা এল। এখন কয়টা?
+
+5. চারটা! দারুণ গুনেছ!
+
+6. উপহারের বাক্স! দুইটা আর চারটা, মিলে কত?
+
+7. ছয়! হুররে! তুমি তো যোগের ওস্তাদ!
+
+8. বাসায় খেলনা দিয়ে যোগ খেলো! আব্বু-আম্মুকে বলো টুনটুনির খেলাঘর সাবস্ক্রাইব করে দিতে। টাটা!
