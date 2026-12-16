@@ -1,0 +1,9 @@
+The attached audio is a Bangla narration that reads the numbered paragraphs below, in order. Listen carefully and give the exact start time in seconds (one decimal) at which each numbered paragraph begins in the audio. Reply ONLY with a JSON array of 7 numbers, nothing else.
+
+[1] টাপুর টুপুর! বৃষ্টি লিখতে ব-এর নিচে বাঁকা ওটা কী বসে?
+[2] ওর নাম ঋ-কার। বসে বর্ণের নিচে। ব আর ঋ-কার মিলে বৃ! বৃ দিয়ে বৃষ্টি!
+[3] এবার দীর্ঘ ঊ-কার। এটাও থাকে নিচে। স আর ঊ-কার মিলে সূ! সূ দিয়ে সূর্য!
+[4] এবার তুমি বলো তো! ক আর ঋ-কার মিলে কী?
+[5] কৃ! কৃ দিয়ে কৃষক! কী সুন্দর পড়লে!
+[6] আর প-এর নিচে ঊ-কার দিলে? পূ! পূ দিয়ে পূর্ণিমা, গোল চাঁদের রাত!
+[7] বৃষ্টি, সূর্য, কৃষক, পূর্ণিমা, সব পড়ে ফেললে! আব্বু-আম্মুকে বলো টুনটুনির খেলাঘর সাবস্ক্রাইব করে দিতে। টাটা!
