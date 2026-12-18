@@ -1,0 +1,9 @@
+The attached audio is a Bangla narration of the following numbered paragraphs, read in order. For each paragraph give the time in seconds (decimal, from the start of the audio) when its first word starts. Also list any words that are missing, added or clearly mispronounced. Reply ONLY with JSON of the form {"starts":[...],"problems":[...]} with exactly 7 numbers in starts.
+
+1. ঢ্যাম কুড়কুড়! ঢোল বাজছে! ঢোল লিখতে ঢ-এর দুই পাশে ওরা কারা?
+2. ওরা দুজন মিলে ও-কার! একজন আগে, একজন পরে। ঢ আর ও-কার মিলে ঢো! ঢোল!
+3. এবার ঔ-কার। এটাও দুই পাশে, ডানের লাঠিতে একটা লেজ! ম আর ঔ-কার মিলে মৌ! মৌমাছি!
+4. এবার তুমি পড়ো! গ আর ও-কার মিলে কী?
+5. গো! গো দিয়ে গোলাপ! একদম ঠিক!
+6. ন আর ঔ-কার মিলে? নৌ! নৌ দিয়ে নৌকা!
+7. কার চিহ্নের সব পর্ব শেষ, শাবাশ! আব্বু-আম্মুকে বলো টুনটুনির খেলাঘর সাবস্ক্রাইব করে দিতে। টাটা!

@@ -1,0 +1,9 @@
+The attached audio is a Bangla narration of the following numbered paragraphs, read in order. For each paragraph give the time in seconds (decimal, from the start of the audio) when its first word starts. Also list any words that are missing, added or clearly mispronounced. Reply ONLY with JSON of the form {"starts":[...],"problems":[...]} with exactly 7 numbers in starts.
+
+1. হাআআ! মুখ থেকে ধোঁয়া বের হচ্ছে! আগুন নাকি?
+2. না না! আমাদের গরম নিঃশ্বাসে লুকিয়ে থাকে চোখে না দেখা পানি।
+3. ঠান্ডা বাতাসে সেই পানি হয় ছোট্ট ছোট্ট ফোঁটা। অনেক ফোঁটা মিলে একটা ছোট্ট মেঘ!
+4. বলো তো, গরমকালেও কি মুখে এমন মেঘ হয়?
+5. না! মেঘ বানাতে লাগে ঠান্ডা বাতাস!
+6. এবার পরীক্ষা! আয়নার কাছে হা করে শ্বাস দাও। দেখো, আয়না ঝাপসা!
+7. ঠান্ডা আয়নায় জমেছে নিঃশ্বাসের পানি! আব্বু-আম্মুকে বলো টুনটুনির খেলাঘর সাবস্ক্রাইব করে দিতে। টাটা!
