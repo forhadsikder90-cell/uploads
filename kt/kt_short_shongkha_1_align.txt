@@ -1,0 +1,10 @@
+The attached audio is a Bangla narration of the 8 numbered paragraphs below, read in order. For each paragraph give the time in seconds (decimal, e.g. 12.35) where its first word starts in the audio. Also listen carefully and report any word that is missing, added, clearly mispronounced or replaced by a different word (quote the Bangla word and the time). Reply ONLY with JSON in this form: {"starts":[...8 numbers...],"problems":["..."]}
+
+1. দেখো! এরা দুজন দেখতে আলাদা, কিন্তু নাম একই! বলো তো, কী নাম?
+2. এক! বাংলায় লিখি এক, আর ইংরেজিতে লিখি ওয়ান।
+3. আকাশে সূর্য কয়টা? একটা! আঙুল দিয়ে বাতাসে লেখো, এক!
+4. এবার দুই! বাংলায় লিখি দুই, ইংরেজিতে লিখি টু।
+5. আমাদের চোখ কয়টা? দুইটা! কান কয়টা? দুইটা!
+6. বলো তো! কয়টা প্রজাপতি? এক, না দুই?
+7. দুই! দুইটা প্রজাপতি। ইংরেজিতে টু!
+8. পরের পর্বে তিন আর চার! আব্বু-আম্মুকে বলো টুনটুনির খেলাঘর সাবস্ক্রাইব করে দিতে। টাটা!

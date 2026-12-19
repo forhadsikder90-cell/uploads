@@ -1,0 +1,9 @@
+The attached audio is a Bangla narration of the 7 numbered paragraphs below, read in order. For each paragraph give the time in seconds (decimal, e.g. 12.35) where its first word starts in the audio. Also listen carefully and report any word that is missing, added, clearly mispronounced or replaced by a different word (quote the Bangla word and the time). Reply ONLY with JSON in this form: {"starts":[...7 numbers...],"problems":["..."]}
+
+1. চারজনের মধ্যে তিনজন থাকে পানিতে। একজন দলছুট! কোনটা? বলো তো!
+2. পাখি! মাছ, অক্টোপাস আর তিমি থাকে পানিতে। পাখি ওড়ে আকাশে!
+3. এবার আকাশের পালা! উড়োজাহাজ, প্রজাপতি, হাতি আর ঈগল। কোনটা দলছুট?
+4. হাতি! হাতি উড়তে পারে না! বাকি সবাই ওড়ে।
+5. এবার রাস্তার পালা! গাড়ি, বাস, নৌকা আর সাইকেল। কোনটা দলছুট?
+6. নৌকা! নৌকা চলে পানিতে। বাকিরা চলে রাস্তায়।
+7. কয়টা পারলে? তিনটাই? শাবাশ! আব্বু-আম্মুকে বলো টুনটুনির খেলাঘর সাবস্ক্রাইব করে দিতে। টাটা!
